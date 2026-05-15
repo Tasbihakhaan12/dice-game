@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Battle - Modern Gaming Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="background-effects">
+        <div class="glow-orb glow-1"></div>
+        <div class="glow-orb glow-2"></div>
+        <div class="glow-orb glow-3"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Game Card with Glassmorphism -->
+        <div class="game-card">
+            <!-- Header Section -->
+            <header class="game-header">
+                <h1 class="game-title">Dice Battle</h1>
+                <p class="game-subtitle">Responsive HTML • CSS • JavaScript Dice Game</p>
+            </header>
+
+            <!-- Game Arena -->
+            <div class="game-arena">
+                <!-- Player Section -->
+                <div class="player-section player">
+                    <div class="player-info">
+                        <h2 class="player-name">You</h2>
+                        <div class="score-container">
+                            <span class="score-label">Score</span>
+                            <span class="score-value" id="player-score">0</span>
+                        </div>
+                    </div>
+                    <div class="dice-container">
+                        <div class="dice" id="player-dice">
+                            <div class="dice-face">
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- VS Divider -->
+                <div class="vs-divider">
+                    <span class="vs-text">VS</span>
+                </div>
+
+                <!-- Computer Section -->
+                <div class="player-section computer">
+                    <div class="player-info">
+                        <h2 class="player-name">Computer</h2>
+                        <div class="score-container">
+                            <span class="score-label">Score</span>
+                            <span class="score-value" id="computer-score">0</span>
+                        </div>
+                    </div>
+                    <div class="dice-container">
+                        <div class="dice" id="computer-dice">
+                            <div class="dice-face">
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Result Display -->
+            <div class="result-container">
+                <p class="result-text" id="result-text">Roll the dice to start!</p>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="button-container">
+                <button class="btn btn-primary" id="roll-btn">
+                    <span class="btn-text">Roll Dice</span>
+                    <span class="btn-icon">🎲</span>
+                </button>
+                <button class="btn btn-secondary" id="reset-btn">
+                    <span class="btn-text">Reset Game</span>
+                    <span class="btn-icon">🔄</span>
+                </button>
+            </div>
+
+            <!-- Footer -->
+            <footer class="game-footer">
+                <p>Built with HTML • CSS • JavaScript</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
